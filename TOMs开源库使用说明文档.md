@@ -8,13 +8,23 @@
 
 ![](./media/xz001.png)
 
-## 注册服务
 
-## 访问平台
+
+## 启动服务
 
 1. 解压安装包，进入Windows\bin目录
 2. 双击GWHost1.exe等待网关启动完成。
 3. 进入Windows\IoTCenterWeb\publish目录双击IoTCenterWebApi.exe等待网关启动完成。
+
+## 访问&登录平台
+
+1. 在浏览器访问https://localhost:44380/输入账号密码登录进入当前平台
+
+![](./media/32.png)
+
+账号：admin
+
+密码：ganwei.123
 
 ## 平台功能介绍
 
