@@ -1,5 +1,3 @@
-# TOMs开源软件使用手册
-
 ## 软件下载
 
 1. 进入[Releases · ganweisoft/TOMs](https://github.com/ganweisoft/TOMs/releases)
