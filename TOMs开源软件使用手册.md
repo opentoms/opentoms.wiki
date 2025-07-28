@@ -330,11 +330,6 @@
 
 输入参数后点击**确认**。   ![](./media/29.png)
 
-  
-
-<details class="custom-block details" open> 
-<summary>遥测参数详解</summary>
-
 1.  **遥测名称**
 
        可自定义当前遥测的名称。
@@ -627,9 +622,6 @@
 ![](./equipmedia/6b8855d06593164149edd67b29966300.png)
 
 #### 遥信量删除
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -997,9 +989,6 @@
 
 #### 编辑遥测
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
 1.  登录系统。
 
 2.  在左侧菜单栏找到**设备管理**。
@@ -1061,9 +1050,6 @@
 
 
 #### 新增遥信
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -1172,9 +1158,6 @@
 
 #### 编辑设置
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
 1.  登录系统。
 
 2.  在左侧菜单栏找到**设备管理**。
@@ -1236,9 +1219,6 @@
 系统支持对设备、测点及设置信息的批量管理，支持批量修改、批量删除、批量移动，支持将设备导出为文件。
 
 #### 批量修改
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -1796,9 +1776,6 @@
 
 #### 查询设备事件
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
 1.  登录系统。
 
 2.  在左侧菜单栏找到**设备事件**。
@@ -1815,12 +1792,8 @@
 
        ![](./media/sj001.png)
 
-</details>
 
 #### 查询遥测事件
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -1838,12 +1811,8 @@
 
        ![](./media/sj002.png)
 
-</details>
 
 #### 查询遥信事件
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统
 
@@ -1861,12 +1830,8 @@
 
        ![](./media/sj003.png)
 
-</details>
 
 #### 查询设置事件
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -1888,9 +1853,6 @@
 
 #### 查询设备
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
 1.  登录系统。
 
 2.  在左侧菜单栏选择**设备事件**。
@@ -1901,15 +1863,12 @@
 
        ![](./media/5.png)
 
-</details>
-
 ## 系统事件
 
 支持用户查看系统事件。
 
 ### 功能清单
 
-<div class="tzuzhi">
 
 | **序号** | **功能清单**     | **功能描述**                                  |
 |:----------:|------------------|-----------------------------------------------|
