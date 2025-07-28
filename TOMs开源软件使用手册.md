@@ -104,9 +104,6 @@
 
 ![](./media/15.png)
 
-设置类型为输入参数设置：
-
-![](./media/16.png)
 
 注意：能否输入是由设备管理-设置界面的设置类型所决定的，例如：如果设置类型为输入参数设置，即可输入；如果设置类型为设备遥信设置，即不能输入。
 
@@ -651,11 +648,6 @@
 
 #### 添加设置
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
-操作步骤：
-
 1.  操作步骤：登录系统。
 
 2.  在左侧菜单栏找到**产品管理**。
@@ -814,9 +806,6 @@
 
 #### 编辑设置
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
 1.  操作步骤：登录系统。
 
 2.  在左侧菜单栏找到**产品管理**。
@@ -832,9 +821,6 @@
 
 #### 删除设置
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
 1.  登录系统。
 
 2.  在左侧菜单栏找到**产品管理**。
@@ -848,12 +834,9 @@
 
 在弹窗中点击**确认**。   ![](./equipmedia/8223d5b5256d9119615b60ace7d396c3.png)
 
-</details>
+
 
 #### 查询
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -896,9 +879,6 @@
 
 #### 添加分组
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
 1.  登录系统。
 
 2.  在左侧菜单栏找到**设备管理**。
@@ -914,9 +894,6 @@
 ![](./equipmedia/a152c02df05349da4815463887ae3ca7.png)
 
 #### 分组重命名
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -934,9 +911,6 @@
 点击**确认**，重命名完成，页面显示新的分组名称。     ![](./equipmedia/20da8d767afcf81137f577372514de12.png)
 
 #### 删除分组
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -962,9 +936,6 @@
 
 #### 新增设备
 
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
-
 1.  登录系统。
 
 2.  在左侧菜单栏找到**设备管理**。
@@ -983,9 +954,6 @@
 点击**确认**，新增设备成功。   ![](./equipmedia/dfe3fdefb1f80225484fbf69656efe46.png)
 
 #### 编辑设备
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
@@ -1011,9 +979,6 @@
 
 
 #### 新增遥测
-
-<details class="custom-block details" open> 
-<summary>操作步骤：</summary>
 
 1.  登录系统。
 
