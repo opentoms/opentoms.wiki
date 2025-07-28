@@ -1,4 +1,4 @@
-## 软件下载
+# 软件下载
 
 1. 进入[Releases · ganweisoft/TOMs](https://github.com/ganweisoft/TOMs/releases)
 2. 选择平台版本，下载最新版本。
@@ -8,13 +8,13 @@
 
 
 
-## 启动服务
+# 启动服务
 
 1. 解压安装包，进入Windows\bin目录
 2. 双击GWHost1.exe等待网关启动完成。
 3. 进入Windows\IoTCenterWeb\publish目录双击IoTCenterWebApi.exe等待网关启动完成。
 
-## 访问&登录平台
+# 访问&登录平台
 
 1. 在浏览器访问https://localhost:44380/输入账号密码登录进入当前平台
 
@@ -24,7 +24,7 @@
 
 密码：ganwei.123
 
-## 平台功能介绍
+# 平台功能介绍
 
 ### 设备列表
 
